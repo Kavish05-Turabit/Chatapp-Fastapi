@@ -1,0 +1,5 @@
+class RabbitMQVars:
+    RABBITMQ_LOCAL_HOSTNAME = 'localhost'
+    RABBITMQ_NETWORK_HOSTNAME = ''
+    RABBITMQ_PORT = 5673
+    VAR = 0

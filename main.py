@@ -38,7 +38,15 @@ async def get_messages():
 @app.post("/login")
 async def user_login(user: User):
     await user.insert()
+    await user.de
     return "Login Successful! You can message now"
+
+@app.get("/greetuser")
+def add_user_glory(gender: bool,name: str = "Nobody"):
+    if gender:
+        return f"hello Mr {name}"
+    else:
+        return f"hello Ms {name}"
 
 
 app.mount("/", StaticFiles(directory="static", html=True), name="static")
