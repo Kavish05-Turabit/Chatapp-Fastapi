@@ -92,7 +92,7 @@ async function handle_login(event) {
             localStorage.setItem('username', name.value)
             const result = await response.json();
 
-            const element = document.getElementById("element-id-to-delete");
+            const element = document.getElementById("loginform");
             element.remove();
             statusbox.textContent = `Success! Welcome ${name.value}`;
             statusbox.style.color = 'green';

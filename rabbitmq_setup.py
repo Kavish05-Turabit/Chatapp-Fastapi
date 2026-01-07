@@ -30,7 +30,7 @@ class rabbitMQprod():
         self.routing_key = routing_key if routing_key else self.queue
         self.exchange = exchange
         if queue:
-            self._chanel.queue_declare(queue=self.queue)
+            self._chanel.queue_declare(queue=self.queue,durable=True)
 
     def publish(self,message):
         self._chanel.basic_publish(
@@ -39,4 +39,4 @@ class rabbitMQprod():
             body=message
         )
         print(f"Published Message {message}")
-        rv.VAR += 1
+        rv.VAR += 1 
